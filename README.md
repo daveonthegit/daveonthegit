@@ -14,7 +14,6 @@ I build internal tools, AI agent workflows, and production web and mobile apps. 
 
 - **[Cosapp.si](https://cosapp.si)** *(Shuk Labs LLC)* — iPhone-first cosplay build planner keeping pieces, tasks, budget, and con days in one place. Waitlist live.
 - **[Agentflow](https://github.com/daveonthegit/agentflow)** — Python CLI and engineering workflow engine that gates AI-written code changes behind schemas, verification checks, and human sign-off.
-- **[job-market-tracker](https://github.com/daveonthegit/job-market-tracker)** — Automated TypeScript + GitHub Actions pipeline capturing daily snapshots of public SWE job-board feeds into JSON with regenerated 30-day trend summaries (112 postings across 29 daily snapshots in the latest window).
 - **[OutfAI](https://github.com/daveonthegit/OutfAI)** ([live](https://outfai.vercel.app)) — Wardrobe-first outfit intelligence app generating mood- and weather-aware outfits from your own closet.
 - **[Kyarafit](https://github.com/daveonthegit/Kyarafit)** ([live](https://www.kyarafit.com)) — Mobile-first cosplay wardrobe and coord planner with build tracking and restock alerts.
 
