@@ -5,7 +5,9 @@
 ## About Me
 I'm a Full Stack Developer at Secco Squared building internal tools, AI agents, and production web apps. Fluent across TypeScript, React, Next.js, Node.js, Python, Go, and C, I like hard, load-bearing work: tools that replace manual entry, APIs that don't lose data when a partner goes down, and pipelines that make systems cheaper to change.
 
-- I'm currently building **[Cosapp.si](https://cosapp.si), the cosplay build planner**, under Shuk Labs LLC. Pieces, tasks, budget and every con day of a cosplay in one place, iPhone first. The waitlist is open.
+- I run **[Shuk Labs](https://shuklabs.com)**, my studio for apps and Roblox games.
+- I'm currently building **[Cosapp.si](https://cosapp.si), the cosplay build planner**, under Shuk Labs. Pieces, tasks, budget and every con day of a cosplay in one place, iPhone first. The waitlist is open.
+- Also in the works at Shuk Labs: **[SL Code](https://slcode.shuklabs.com)**, a coding app where one supervising agent runs a fleet of coding agents across my machines and asks me when a decision is mine to make.
 - On the side: **[Agentflow](https://github.com/daveonthegit/agentflow)**, a Python CLI that gates AI-written code changes behind schemas and human sign-off.
 - How to reach me: **dxiao3043@gmail.com**
 - Fun fact: **I am a top 200 Minesweeper.online player**
